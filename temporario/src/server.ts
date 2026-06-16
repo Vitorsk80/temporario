@@ -39,7 +39,10 @@ const { hostname, port } = Bun.serve({
         },
         "/item/:id": {
             GET: (req) => {
-                const item = Item.load(req.params.id)
+                const item = parseInt(Item.load(req.params.id))
+
+                if(item !== )
+
                 return Response.json(item)
             }
         }
